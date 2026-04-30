@@ -91,8 +91,8 @@ def build_pdf(output_path):
     story.append(Spacer(1, 4))
     story.append(Paragraph(
         "📍 Київ, Україна   |   "
-        "📧 bogdanlevishchev@gmail.com   |   "
-        '🔗 <a href="https://www.linkedin.com/in/bogdanlevishchev/" color="#2563EB">LinkedIn</a>',
+        "bogdanlevishchev@gmail.com   |   "
+        '<a href="https://www.linkedin.com/in/bogdanlevishchev/" color="#2563EB">LinkedIn</a>',
         s["contact"]
     ))
     story.append(Spacer(1, 10))
