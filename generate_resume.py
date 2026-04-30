@@ -91,8 +91,8 @@ def build_pdf(output_path):
     story.append(Spacer(1, 4))
     story.append(Paragraph(
         "📍 Київ, Україна   |   "
-        "📧 bogdanlevishchev@gmail.com   |   "
-        '🔗 <a href="https://www.linkedin.com/in/bogdanlevishchev/" color="#2563EB">LinkedIn</a>',
+        "bogdanlevishchev@gmail.com   |   "
+        '<a href="https://www.linkedin.com/in/bogdanlevishchev/" color="#2563EB">LinkedIn</a>',
         s["contact"]
     ))
     story.append(Spacer(1, 10))
@@ -107,7 +107,7 @@ def build_pdf(output_path):
         "Досвід інтеграції з REST API: retry-логіка, нормалізація відповідей, централізація запитів. "
         "Знайомий з Angular Signals (signal, computed, toSignal), активно вивчаю підхід у рамках переходу на Angular 20+. "
         "Регулярно рефакторю legacy-код та оптимізую продуктивність (OnPush, lazy loading). "
-        "Відкритий до роботи з real-time інтеграціями та платіжними флоу.",
+        "Відкритий до роботи з real-time інтеграціями (WebSocket / SignalR).",
         s["body"]
     ))
 
@@ -176,7 +176,7 @@ def build_pdf(output_path):
 
     extra = [
         ("Англійська",       "Pre-Intermediate (A2–B1) — читання технічної документації"),
-        ("Формат роботи",    "Remote / Hybrid / Office — за домовленістю"),
+        ("Формат роботи",    "Remote"),
     ]
     for label, value in extra:
         row_data = [[
